@@ -20,8 +20,7 @@ NexThings IoT Core aims to provide:
 
 ## System Architecture
 
-![System Architecture](https://github.com/user-attachments/assets/9838ca89-5ec4-4724-827d-c88987064cdc)
-[View read-only system architecture diagram on Excalidraw](https://excalidraw.com/#json=nyy-tAB_571R9qm-UG_Rv,-QdnAUsFs9BxyYvwtVox8w)
+<img width="3900" height="2169" alt="image" src="https://github.com/user-attachments/assets/605b62af-62d9-4264-ad0e-282de2635e58" />
 
 ## Key Features
 
